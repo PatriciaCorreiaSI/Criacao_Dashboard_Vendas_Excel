@@ -4,7 +4,7 @@
 
 Este projeto apresenta um **Dashboard interativo de Vendas de Assinaturas** desenvolvido no Microsoft Excel, inspirado no visual do Xbox Game Pass a partir de uma base de dados fictícia fornecida durante o Bootcamp da DIO em parceria com a Totvs. O dashboard foi criado para análise e visualização de dados de assinantes, permitindo insights sobre receitas, tipos de planos e adesão a passes de jogos adicionais.
 
-![Excel Dashboard](screenshot.png)
+![Excel Dashboard](https://github.com/PatriciaCorreiaSI/Criacao_Dashboard_Vendas_Excel/blob/main/screenshot_dashboard.png)
 
 ---
 
